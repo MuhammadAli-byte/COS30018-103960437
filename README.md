@@ -1,8 +1,6 @@
-<h1><b>OPTION B - Stock Prediction System</b></h1>
+<h1><b>Stock Prediction System</b></h1>
 
-<h3>Student name :  Muhammad Ali</h3>
-<h3>Student ID : 103960437</h3>
-<h3>Unit ID : COS30018 - Intelligent Systems</h3>
+This project aims to develop a stock price prediction system using a combination of deep learning models (LSTM, GRU, Backpropagation) and statistical models (SARIMA). The system is designed to predict stock prices over multiple future steps, using a comprehensive dataset from Yahoo Finance. The primary goal is to create an ensemble model that combines predictions from different techniques for improved accuracy and robustness.
 
 <br> 
 <b>STEPS TO RUN</b><br>
